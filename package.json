@@ -1,0 +1,21 @@
+{
+  "name": "node-programjs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:be dev:fe",
+    "dev:be": "cross-env PORT=4001 npm --prefix backend run dev",
+    "dev:fe": "npm --prefix frontend run dev",
+    "build": "npm-run-all --parallel build:be build:fe",
+    "build:be": "npm --prefix backend run build",
+    "build:fe": "npm --prefix frontend run build",
+    "start": "npm-run-all --parallel start:be start:fe",
+    "start:be": "npm --prefix backend run start",
+    "start:fe": "npm --prefix frontend run build && npm --prefix frontend run preview",
+    "test:deploy": "node test-deploy-example.js"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "npm-run-all": "^4.1.5"
+  }
+}

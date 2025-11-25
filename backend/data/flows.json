@@ -1,0 +1,56 @@
+{
+  "id": "flow-1",
+  "label": "Main Flow",
+  "nodes": [
+    {
+      "id": "node-7dc8beff-5645-4b0b-8912-98f00234fe48",
+      "type": "inject",
+      "config": {
+        "payload": "on",
+        "intervalMs": 0,
+        "name": "11"
+      },
+      "position": {
+        "x": -32,
+        "y": 145.5
+      },
+      "wires": [
+        [
+          "node-d8dcaca2-89ce-404c-9cb6-9d3b2da74c62"
+        ]
+      ]
+    },
+    {
+      "id": "node-d8dcaca2-89ce-404c-9cb6-9d3b2da74c62",
+      "type": "fan",
+      "config": {
+        "endpoint": "",
+        "method": "GET",
+        "pollInterval": 3000,
+        "initialState": "on",
+        "speed": 50
+      },
+      "position": {
+        "x": 196.17037533745741,
+        "y": 73.83187962447428
+      },
+      "wires": [
+        [
+          "node-3f1019f1-3032-4e78-9c3d-a48ca7e6f40e"
+        ]
+      ]
+    },
+    {
+      "id": "node-3f1019f1-3032-4e78-9c3d-a48ca7e6f40e",
+      "type": "debug",
+      "config": {},
+      "position": {
+        "x": 486.7797301666586,
+        "y": 121.44119933154408
+      },
+      "wires": [
+        []
+      ]
+    }
+  ]
+}
